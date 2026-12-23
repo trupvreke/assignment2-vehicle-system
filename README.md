@@ -137,9 +137,16 @@ java Main
 
 ## E. Screenshots
 
-The following screenshot demonstrates the program output, including engine operations, vehicle information, and assigned drivers.
+The following screenshots demonstrate the program output for each vehicle type.
 
-![Vehicle Management System Output](docs/screenshots/vehicle-system-output.png)
+### Car
+![Car Output](docs/screenshots/car.png)
+
+### Motorcycle
+![Motorcycle Output](docs/screenshots/motorcycle.png)
+
+### Truck
+![Truck Output](docs/screenshots/truck.png)
 
 ## F. Reflection
 
